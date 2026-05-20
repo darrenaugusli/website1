@@ -1,0 +1,125 @@
+<html>
+<head>
+  <title>Nasi SEDA Ayam - Rumah Makan APIN</title>
+  <link rel="stylesheet" href="website.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="warung-apin.png" class="banner">
+</div>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <div class="menu">
+    <button>Ayam Bakar</button>
+    <div class="submenu">
+      <a href="ayam-bakar-kecap.html">Bumbu Kecap</a>
+      <a href="ayam-bakar-rujak.html">Bumbu Rujak</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Ayam Goreng</button>
+    <div class="submenu">
+      <a href="ayam-goreng-tepung.html">Goreng Tepung</a>
+      <a href="ayam-goreng-kampung.html">Goreng Kampung</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Menu SEDA</button>
+    <div class="submenu">
+      <a href="menu-seda-ayam.html">Nasi SEDA Ayam</a>
+      <a href="menu-seda-ikan.html">Nasi SEDA Ikan</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Sup &amp; Soto</button>
+    <div class="submenu">
+      <a href="sup-ayam.html">Sup Ayam</a>
+      <a href="soto-medan.html">Soto Medan</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Minuman</button>
+    <div class="submenu">
+      <a href="minuman-teh.html">Teh &amp; Kopi</a>
+      <a href="minuman-jus.html">Jus &amp; Jeruk</a>
+    </div>
+  </div>
+  <div class="nav-kanan">
+    <div class="nav-cart" onclick="bukaKeranjang()"><span class="cart-angka">0</span></div>
+    <a href="register.html" class="nav-daftar">Daftar</a>
+  </div>
+</div>
+
+<h2 class="judul-menu">Nasi SEDA Ayam</h2>
+<div class="sub-tabs">
+  <a href="menu-seda-ayam.html" class="sub-tab sub-tab-aktif">Nasi SEDA Ayam</a>
+  <a href="menu-seda-ikan.html" class="sub-tab">Nasi SEDA Ikan</a>
+</div>
+<div class="grid">
+  <div class="card">
+    <img src="sedaayamb.webp">
+    <div class="card-info">
+      <p class="nama-makanan">Nasi SEDA Ayam Bakar</p>
+      <p class="harga">Rp 30.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Nasi SEDA Ayam Bakar', 30000, 'https://picsum.photos/seed/nsa1/400/300')"> Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="sedaayam.jfif">
+    <div class="card-info">
+      <p class="nama-makanan">Nasi SEDA Ayam Goreng</p>
+      <p class="harga">Rp 28.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Nasi SEDA Ayam Goreng', 28000, 'https://picsum.photos/seed/nsa2/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="sedaayam.jpeg">
+    <div class="card-info">
+      <p class="nama-makanan">Nasi SEDA Ayam Geprek</p>
+      <p class="harga">Rp 27.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Nasi SEDA Ayam Geprek', 27000, 'https://picsum.photos/seed/nsa3/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="sedaayam2.jfif">
+    <div class="card-info">
+      <p class="nama-makanan">Nasi SEDA Ayam Penyet</p>
+      <p class="harga">Rp 27.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Nasi SEDA Ayam Penyet', 27000, 'https://picsum.photos/seed/nsa4/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="sedaayamk.jfif">
+    <div class="card-info">
+      <p class="nama-makanan">Nasi SEDA Ayam Kremes</p>
+      <p class="harga">Rp 29.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Nasi SEDA Ayam Kremes', 29000, 'https://picsum.photos/seed/nsa5/400/300')">Pesan</button>
+    </div>
+  </div>
+</div>
+
+<div class="footer"><p>&copy; 2026 Rumah Makan APIN. Semua hak dilindungi.</p></div>
+<div id="toast" class="toast"></div>
+
+<div id="popup-keranjang" class="popup-keranjang">
+  <div class="keranjang-box">
+    <div class="keranjang-header">
+      <h2>Keranjang</h2>
+      <button class="keranjang-tutup" onclick="tutupKeranjang()"></button>
+    </div>
+    <div class="keranjang-list" id="daftar-keranjang"></div>
+    <div class="keranjang-footer" id="footer-keranjang" style="display:none">
+      <div class="keranjang-footer-baris">
+        <span>Total</span>
+        <span id="total-harga">Rp 0</span>
+      </div>
+      <button class="btn-checkout" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+</div>
+
+<script src="website.js"></script>
+</body>
+</html>

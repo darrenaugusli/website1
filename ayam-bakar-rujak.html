@@ -1,0 +1,125 @@
+<html>
+<head>
+  <title>Bumbu Rujak - Rumah Makan APIN</title>
+  <link rel="stylesheet" href="website.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="warung-apin.png" class="banner">
+</div>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <div class="menu">
+    <button>Ayam Bakar</button>
+    <div class="submenu">
+      <a href="ayam-bakar-kecap.html">Bumbu Kecap</a>
+      <a href="ayam-bakar-rujak.html">Bumbu Rujak</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Ayam Goreng</button>
+    <div class="submenu">
+      <a href="ayam-goreng-tepung.html">Goreng Tepung</a>
+      <a href="ayam-goreng-kampung.html">Goreng Kampung</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Menu SEDA</button>
+    <div class="submenu">
+      <a href="menu-seda-ayam.html">Nasi SEDA Ayam</a>
+      <a href="menu-seda-ikan.html">Nasi SEDA Ikan</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Sup &amp; Soto</button>
+    <div class="submenu">
+      <a href="sup-ayam.html">Sup Ayam</a>
+      <a href="soto-medan.html">Soto Medan</a>
+    </div>
+  </div>
+  <div class="menu">
+    <button>Minuman</button>
+    <div class="submenu">
+      <a href="minuman-teh.html">Teh &amp; Kopi</a>
+      <a href="minuman-jus.html">Jus &amp; Jeruk</a>
+    </div>
+  </div>
+  <div class="nav-kanan">
+    <div class="nav-cart" onclick="bukaKeranjang()"><span class="cart-angka">0</span></div>
+    <a href="register.html" class="nav-daftar">Daftar</a>
+  </div>
+</div>
+
+<h2 class="judul-menu">Ayam Bakar Bumbu Rujak</h2>
+<div class="sub-tabs">
+  <a href="ayam-bakar-kecap.html" class="sub-tab">Bumbu Kecap</a>
+  <a href="ayam-bakar-rujak.html" class="sub-tab sub-tab-aktif">Bumbu Rujak</a>
+</div>
+<div class="grid">
+  <div class="card">
+    <img src="ayambakarrujak.avif">
+    <div class="card-info">
+      <p class="nama-makanan">Ayam Bakar Rujak Reguler</p>
+      <p class="harga">Rp 25.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Ayam Bakar Rujak Reguler', 25000, 'https://picsum.photos/seed/abr1/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ayambakarrujak.jfif">
+    <div class="card-info">
+      <p class="nama-makanan">Ayam Bakar Rujak Spesial</p>
+      <p class="harga">Rp 32.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Ayam Bakar Rujak Spesial', 32000, 'https://picsum.photos/seed/abr2/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ayambakarrujak.jpeg">
+    <div class="card-info">
+      <p class="nama-makanan">Ayam Bakar Rujak Set Nasi</p>
+      <p class="harga">Rp 28.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Ayam Bakar Rujak Set Nasi', 28000, 'https://picsum.photos/seed/abr3/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ayambakarrujak1.jpg">
+    <div class="card-info">
+      <p class="nama-makanan">Ayam Bakar Rujak Paha</p>
+      <p class="harga">Rp 27.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Ayam Bakar Rujak Paha', 27000, 'https://picsum.photos/seed/abr4/400/300')">Pesan</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ayambakarrujak2.jpg">
+    <div class="card-info">
+      <p class="nama-makanan">Ayam Bakar Rujak Dada</p>
+      <p class="harga">Rp 30.000</p>
+      <button class="btn-pesan" onclick="tambahKeranjang('Ayam Bakar Rujak Dada', 30000, 'https://picsum.photos/seed/abr5/400/300')">Pesan</button>
+    </div>
+  </div>
+</div>
+
+<div class="footer"><p>&copy; 2026 Rumah Makan APIN. Semua hak dilindungi.</p></div>
+<div id="toast" class="toast"></div>
+
+<div id="popup-keranjang" class="popup-keranjang">
+  <div class="keranjang-box">
+    <div class="keranjang-header">
+      <h2>Keranjang</h2>
+      <button class="keranjang-tutup" onclick="tutupKeranjang()"></button>
+    </div>
+    <div class="keranjang-list" id="daftar-keranjang"></div>
+    <div class="keranjang-footer" id="footer-keranjang" style="display:none">
+      <div class="keranjang-footer-baris">
+        <span>Total</span>
+        <span id="total-harga">Rp 0</span>
+      </div>
+      <button class="btn-checkout" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+</div>
+
+<script src="website.js"></script>
+</body>
+</html>
